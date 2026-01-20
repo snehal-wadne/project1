@@ -1,0 +1,179 @@
+/* ========== GLOBAL STYLES ========== */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #fdfdfd;
+    scroll-behavior: smooth; /* Smooth scrolling */
+}
+
+h1, h2, h3, p {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    position: sticky;
+    top: 0;
+    background-color: #004080;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    z-index: 1000;
+}
+
+.divider {
+    width: 50px;
+    height: 3px;
+    background-color: #ffd700;
+    margin: 10px auto;
+}
+
+#themeToggle {
+    margin-top: 10px;
+    padding: 8px 16px;
+    font-size: 0.9rem;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: #ffd700;
+    color: #004080;
+    font-weight: bold;
+}
+
+/* ========== SEMESTER SECTIONS ========== */
+.rank-section {
+    padding: 50px 20px;
+    background-color: #fdfdfd;
+    min-height: 100vh;
+}
+
+.rank-section h1 {
+    text-align: center;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.2rem;
+    color: #004080;
+    margin-bottom: 10px;
+}
+
+.rank-section .congrats {
+    text-align: center;
+    font-size: 1.1rem;
+    margin-bottom: 40px;
+    color: #333;
+}
+
+/* ========== FULL SCREEN SEMESTER 1 ========== */
+#sem1 {
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #e6f0ff;
+}
+
+/* ========== RANK CARDS ========== */
+.rank-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+.rank-card {
+    width: 200px;
+    text-align: center;
+    padding: 20px;
+    border-radius: 80px; /* Updated border radius */
+    background: rgba(255, 255, 255, 0.15); /* Glass effect base */
+    backdrop-filter: blur(10px); /* Glass effect */
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    transition: transform 0.4s, box-shadow 0.4s, background 0.4s;
+    cursor: pointer;
+}
+
+.rank-card:hover {
+    transform: translateY(-10px) scale(1.05);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.25); /* slightly more visible glass on hover */
+}
+
+.rank-card img {
+    width: 100px;
+    height: 100px;
+    border-radius:30%;
+    object-fit: cover;
+    margin-bottom: 5%;
+}
+
+.rank-card h3 {
+    color: #004080;
+    font-size: 1.1rem;
+    margin-top: 5px;
+}
+
+.badge {
+    width: 35px;
+    height: 35px;
+    background-color: #ffd700;
+    color: #004080;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    margin: 0 auto 10px auto;
+    font-size: 1rem;
+}
+
+/* ========== SEMESTER 1 COPY INSIDE SEM 2 ========== */
+.sem1-copy {
+    margin-bottom: 40px;
+    padding: 20px;
+    border-radius: 40px; /* rounded corners for reference box */
+    background-color: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    border: 2px dashed rgba(255, 255, 255, 0.3);
+}
+
+/* ========== SEMESTER 2 SECTION ========== */
+#sem2 {
+    background-color: #fff0f5;
+}
+
+/* ========== RESPONSIVE DESIGN ========== */
+@media (max-width: 768px) {
+    .rank-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .rank-card {
+        width: 80%;
+    }
+}
+
+/* ========== DARK THEME ================= */
+.dark-theme {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+.dark-theme .rank-card {
+    background: rgba(255, 255, 255, 0.1);
+    color: #f0f0f0;
+}
+
+.dark-theme .sem1-copy {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: rgba(255, 255, 255, 0.3);
+}
+
+.dark-theme .header {
+    background-color: #000033;
+    color: #ffd700;
+}
